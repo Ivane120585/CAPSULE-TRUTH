@@ -38,7 +38,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
     return res.status(200).json({ ok: true, title, description, ipfsHash })
   } catch (error) {
-    console.error('Capsule creation failed:', error)
+    console.error('Capsule creation failed')
     return res.status(500).json({ error: 'Failed to process capsule metadata' })
   }
 }
